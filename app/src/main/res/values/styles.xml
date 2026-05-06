@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppTheme.Button.NoBorder" parent="Widget.MaterialComponents.Button">
+        <!-- Remove border -->
+        <item name="strokeWidth">0dp</item>
+        <!-- Button background color -->
+        <item name="backgroundTint">@color/white</item>
+        <!-- Button text color -->
+        <item name="android:textColor">@color/black</item>
+        <item name="android:background">@color/white</item>
+    </style>
+</resources>
